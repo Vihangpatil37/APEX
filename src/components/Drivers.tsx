@@ -79,17 +79,14 @@ const DriverCard: React.FC<DriverProfile> = ({ number, name, role, image, stats,
       style={{ transitionDelay: `${delay}ms` }}
     >
       <div className="absolute inset-0 z-[1] overflow-hidden">
-        <picture>
-          <source srcSet={image.replace(/\.(jpg|jpeg|png)$/, '.webp')} type="image/webp" />
-          <img 
-            ref={imgRef}
-            src={image} 
-            alt="" 
-            role="presentation"
-            loading="lazy"
-            className="w-full h-[120%] object-cover filter brightness-30 contrast-110 grayscale-[40%] transition-all duration-600 group-hover:brightness-45 group-hover:grayscale-0 group-hover:scale-105 scale-110 -top-[10%] relative" 
-          />
-        </picture>
+        <img 
+          ref={imgRef}
+          src={image} 
+          alt={name} 
+          role="presentation"
+          loading="lazy"
+          className="w-full h-[120%] object-cover filter brightness-[0.7] contrast-110 grayscale-[20%] transition-all duration-600 group-hover:brightness-90 group-hover:grayscale-0 group-hover:scale-105 scale-110 -top-[10%] relative" 
+        />
       </div>
       <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/20 z-[1]" />
       
@@ -138,10 +135,10 @@ const Drivers: React.FC = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-[2px]">
         <DriverCard 
-          number="16"
+          number="1"
           name="M. VERSTAPPEN"
           role="1st Driver — World Champion"
-          image="/images/f1-driver.jpg"
+          image="/images/verstappen.png"
           stats={[
             { val: '63', lbl: 'Wins' },
             { val: '40', lbl: 'Poles' },
@@ -149,10 +146,10 @@ const Drivers: React.FC = () => {
           ]}
         />
         <DriverCard 
-          number="11"
+          number="44"
           name="L. HAMILTON"
           role="2nd Driver — 7x World Champion"
-          image="/images/f1-hero.jpg"
+          image="/images/hamilton.png"
           delay={200}
           stats={[
             { val: '103', lbl: 'Wins' },

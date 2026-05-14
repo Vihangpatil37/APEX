@@ -13,7 +13,7 @@ const techData: TechModule[] = [
     unit: "HP Electric Boost",
     desc: "Kinetic energy recovery during braking, storing up to 2MJ per lap. Deployed strategically for overtaking and defense — the electric turbo revolution.",
     icon: <Zap className="w-5 h-5" />,
-    top: "38%",
+    top: "45%",
     left: "58%"
   },
   {
@@ -23,8 +23,8 @@ const techData: TechModule[] = [
     unit: "% Drag Reduction",
     desc: "Drag Reduction System opens the rear wing flap, reducing drag by up to 20%. The critical overtaking weapon that transforms race strategies.",
     icon: <Wind className="w-5 h-5" />,
-    top: "52%",
-    left: "78%"
+    top: "32%",
+    left: "82%"
   },
   {
     id: 2,
@@ -33,7 +33,7 @@ const techData: TechModule[] = [
     unit: "G Deceleration Force",
     desc: "Carbon-ceramic brake discs operating at 1000°C, delivering 5G of deceleration. From 200 to 0 in just 2.9 seconds — physics-defying stopping power.",
     icon: <CircleDot className="w-5 h-5" />,
-    top: "25%",
+    top: "65%",
     left: "22%"
   },
   {
@@ -43,7 +43,7 @@ const techData: TechModule[] = [
     unit: "% Downforce from Floor",
     desc: "2022 regulations brought back ground-effect aerodynamics. The floor channels air at extreme velocity, creating massive suction — 60% of total downforce.",
     icon: <Layout className="w-5 h-5" />,
-    top: "62%",
+    top: "75%",
     left: "45%"
   }
 ];
@@ -186,9 +186,9 @@ const Technology: React.FC = () => {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(225,6,0,0.03)_0%,transparent_70%)]" />
           
           <img 
-            src="/images/f1-detail.jpg" 
+            src="/images/f1-tech-car.png" 
             alt="F1 Engineering Diagram" 
-            className="w-full h-full object-cover filter brightness-[0.4] contrast-[1.25] saturate-[0.8]"
+            className="w-full h-full object-cover filter brightness-[0.7] contrast-[1.1] saturate-[0.9]"
           />
 
           {/* SVG Connection Lines (Desktop only) */}

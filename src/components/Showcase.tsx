@@ -67,16 +67,13 @@ const Showcase: React.FC = () => {
   return (
     <section ref={containerRef} id="showcase" className="relative p-0 bg-[#0a0a0a] overflow-hidden">
       <div className="relative h-[85vh] min-h-[650px] overflow-hidden group">
-        <picture>
-          <source srcSet="/images/f1-detail.webp" type="image/webp" />
-          <img 
-            src="/images/f1-detail.jpg" 
-            alt="" 
-            role="presentation"
-            loading="lazy"
-            className="showcase-img w-full h-[120%] object-cover scale-[1.03] -top-[10%] relative filter brightness-[0.35] contrast-125 saturate-50 transition-transform duration-[8s] group-hover:scale-105"
-          />
-        </picture>
+        <img 
+          src="/images/f1-detail.jpg" 
+          alt="" 
+          role="presentation"
+          loading="lazy"
+          className="showcase-img w-full h-[120%] object-cover scale-[1.03] -top-[10%] relative filter brightness-[0.35] contrast-125 saturate-50 transition-transform duration-[8s] group-hover:scale-105"
+        />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/95 via-[#0a0a0a]/70 to-[#0a0a0a]/85" />
         
         <div 

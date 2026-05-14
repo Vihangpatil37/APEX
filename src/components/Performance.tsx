@@ -70,10 +70,8 @@ const Performance: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-[60px] md:gap-[80px] items-center">
         
         <div className={`relative opacity-0 translate-y-10 transition-all duration-1000 ease-out overflow-hidden ${isVisible ? 'opacity-100 translate-y-0' : ''}`}>
-          <picture>
-            <source srcSet="/images/f1-cockpit.webp" type="image/webp" />
-            <img ref={imgRef} src="/images/f1-cockpit.jpg" alt="" role="presentation" loading="lazy" className="w-full h-[300px] md:h-[520px] object-cover filter brightness-40 contrast-115 scale-125 -top-10 relative" />
-          </picture>
+          <img ref={imgRef} src="/images/f1-cockpit.jpg" alt="" role="presentation" loading="lazy" className="w-full h-[300px] md:h-[520px] object-cover filter brightness-40 contrast-115 scale-125 -top-10 relative" />
+
           <div className="absolute inset-0 bg-gradient-to-br from-black/40 to-red-600/10" />
           <div className="absolute -bottom-4 -right-4 w-[90px] h-[90px] md:w-[110px] md:h-[110px] bg-red-600 flex flex-col items-center justify-center clip-skew shadow-[0_0_40px_rgba(225,6,0,0.35)]">
             <span className="font-['Bebas_Neue'] text-3xl md:text-[34px] text-white leading-none">P1</span>

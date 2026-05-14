@@ -84,16 +84,13 @@ const Hero: React.FC = () => {
       </div>
       
       <div className="absolute inset-0 z-[2] overflow-hidden">
-        <picture>
-          <source srcSet="/images/f1-hero.webp" type="image/webp" />
-          <img 
-            src="/images/f1-hero.jpg" 
-            alt="" 
-            role="presentation"
-            fetchPriority="high"
-            className="hero-bg-img w-full h-[120%] object-cover scale-110 -top-[10%] relative filter brightness-25 contrast-115 saturate-50"
-          />
-        </picture>
+        <img 
+          src="/images/f1-hero.jpg" 
+          alt="" 
+          role="presentation"
+          fetchPriority="high"
+          className="hero-bg-img w-full h-[120%] object-cover scale-110 -top-[10%] relative filter brightness-25 contrast-115 saturate-50"
+        />
         <div className="absolute inset-0 bg-[linear-gradient(160deg,rgba(0,0,0,0.92)_0%,rgba(0,0,0,0.5)_35%,rgba(0,0,0,0.15)_55%,rgba(0,0,0,0.6)_80%,rgba(0,0,0,0.95)_100%)]" />
       </div>
       
